@@ -139,7 +139,7 @@ const LINKS = {
   grupo:    "https://chat.whatsapp.com/FNRWOiXpOR48BwWTn3oELg",  // link do Grupo do WhatsApp (https://chat.whatsapp.com/...)
 };
 for (const [k, v] of Object.entries(LINKS)) document.getElementById("lk-" + k).href = v;
-const ofertas = [{"t": "Placa NFC Pix Pagamento", "p": 29.9, "d": null, "img": "https://res.cloudinary.com/qstw5zan/image/upload/v1796432562/byuboqpxnrierf7atthf.jpg", "u": "https://s.shopee.com.br/3B9VMnWUOm", "h": "09:45", "c": "Eletrônicos"}];
+const ofertas = [{"t": "Vitafor - Creatine Creatina Monohidratada - 300g", "p": 57.0, "d": 53, "img": "https://m.media-amazon.com/images/I/51MhtOlCGVL.jpg", "u": "https://www.amazon.com.br/dp/B07LCTTF8V?tag=economianob02-20", "h": "10:34", "c": "Beleza e saúde"}, {"t": "Placa NFC Pix Pagamento", "p": 29.9, "d": null, "img": "https://res.cloudinary.com/qstw5zan/image/upload/v1796432562/byuboqpxnrierf7atthf.jpg", "u": "https://s.shopee.com.br/3B9VMnWUOm", "h": "09:45", "c": "Eletrônicos"}];
 const cupons = [{"loja": "Mercado Livre", "hora": "09:00", "regras": ["15% OFF · acima de R$ 249, limite R$ 80 OFF", "10% OFF · acima de R$ 299, limite R$ 80 OFF"], "codigos": ["6LMELI", "MELI36"], "fonte": "https://t.me/CuponsCupomBR/2215"}, {"loja": "Mercado Livre", "hora": "00:00", "regras": ["R$ 40 OFF · acima de R$ 199"], "codigos": ["CAVSHCJ"], "fonte": "https://t.me/CuponsCupomBR/2214"}];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]));
 const loja = u => /amazon|amzn\./.test(u) ? "Amazon" : /meli|mercadoliv/.test(u) ? "Mercado Livre" : /shopee/.test(u) ? "Shopee" : /shein/.test(u) ? "SHEIN" : "";
