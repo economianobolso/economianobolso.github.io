@@ -139,7 +139,7 @@ const LINKS = {
   grupo:    "https://chat.whatsapp.com/FNRWOiXpOR48BwWTn3oELg",  // link do Grupo do WhatsApp (https://chat.whatsapp.com/...)
 };
 for (const [k, v] of Object.entries(LINKS)) document.getElementById("lk-" + k).href = v;
-const ofertas = [{"t": "Café com Deus Pai 2025: porções diárias de transformação", "p": 22.49, "d": 80, "img": "https://m.media-amazon.com/images/I/61i2OWGjOML.jpg", "u": "https://www.amazon.com.br/dp/6585930010?tag=economianob02-20", "h": "08:49", "c": "Mercado"}];
+const ofertas = [{"t": "Café com Deus Pai 2025: porções diárias de transformação", "p": 22.49, "d": 80, "img": "https://m.media-amazon.com/images/I/61i2OWGjOML.jpg", "u": "https://www.amazon.com.br/dp/6585930010?tag=economianob02-20", "h": "08:49", "c": "Mercado"}, {"t": "Thrustmaster Simtask Kit De Direção Preto", "p": 244.5, "d": 69, "img": "https://http2.mlstatic.com/D_Q_NP_2X_842820-MLA100007270573_122025-AB.webp", "u": "https://meli.la/1Big3C2", "h": "08:51", "c": "Outros"}];
 const cupons = [];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]));
 const loja = u => /amazon|amzn\./.test(u) ? "Amazon" : /meli|mercadoliv/.test(u) ? "Mercado Livre" : /shopee/.test(u) ? "Shopee" : /shein/.test(u) ? "SHEIN" : "";
