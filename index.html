@@ -139,7 +139,7 @@ const LINKS = {
   grupo:    "https://chat.whatsapp.com/FNRWOiXpOR48BwWTn3oELg",  // link do Grupo do WhatsApp (https://chat.whatsapp.com/...)
 };
 for (const [k, v] of Object.entries(LINKS)) document.getElementById("lk-" + k).href = v;
-const ofertas = [{"t": "Mestres Da Aventura E Ficção, De Emilio Balcarce. Tai Editora, Capa Dura Em Português, 2023", "p": 27.99, "d": 68, "img": "https://http2.mlstatic.com/D_Q_NP_2X_837869-MLU77445276421_072024-AB.webp", "u": "https://meli.la/17qHNiH", "h": "07:11", "c": "Outros"}, {"t": "MIZUNO", "p": 202.0, "d": 55, "img": "https://m.media-amazon.com/images/I/51Jt6ux9cgL.jpg", "u": "https://www.amazon.com.br/dp/B0H5Y6Z8DN?tag=economianob02-20", "h": "07:15", "c": "Outros"}];
+const ofertas = [{"t": "Mestres Da Aventura E Ficção, De Emilio Balcarce. Tai Editora, Capa Dura Em Português, 2023", "p": 27.99, "d": 68, "img": "https://http2.mlstatic.com/D_Q_NP_2X_837869-MLU77445276421_072024-AB.webp", "u": "https://meli.la/17qHNiH", "h": "07:11", "c": "Outros"}, {"t": "NIOXIN", "p": 61.63, "d": 54, "img": "https://m.media-amazon.com/images/I/61j6Smwp+WL.jpg", "u": "https://www.amazon.com.br/dp/B0DK8BSRWM?tag=economianob02-20", "h": "08:01", "c": "Outros"}, {"t": "MIZUNO", "p": 202.0, "d": 55, "img": "https://m.media-amazon.com/images/I/51Jt6ux9cgL.jpg", "u": "https://www.amazon.com.br/dp/B0H5Y6Z8DN?tag=economianob02-20", "h": "07:15", "c": "Outros"}];
 const cupons = [];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]));
 const loja = u => /amazon|amzn\./.test(u) ? "Amazon" : /meli|mercadoliv/.test(u) ? "Mercado Livre" : /shopee/.test(u) ? "Shopee" : /shein/.test(u) ? "SHEIN" : "";
